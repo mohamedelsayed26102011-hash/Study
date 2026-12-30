@@ -1,0 +1,29 @@
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local configuration
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Signing files and private keys
+*.jks
+*.keystore
+keystore.properties
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
